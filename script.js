@@ -1,3 +1,4 @@
+console.log('WebGL support:', !!window.WebGLRenderingContext && !!document.createElement('canvas').getContext('webgl'));
 console.log('script.js loaded');
 document.addEventListener('DOMContentLoaded', () => {
     console.log('DOM fully loaded');
